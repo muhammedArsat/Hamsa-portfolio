@@ -12,7 +12,7 @@ const TimeLine = () => {
           </span>
           <div className="mt-3 sm:pe-8">
             <h3 className="text-lg font-semibold text-gray-900 dark:text-white">
-              B.E Computer Science and Engineering
+              B.E CSE
             </h3>
             <time className="block mb-2 text-sm font-normal leading-none text-gray-400 dark:text-gray-500">
               Bannari Amman Institute Of Technology
@@ -81,7 +81,7 @@ const TimeLine = () => {
           </div>
           <div className="mt-3 sm:pe-8">
             <h3 className="text-lg font-semibold text-gray-900 dark:text-white">
-              B.E Computer Science and Engineering
+              B.E CSE
             </h3>
             <time className="block mb-2 text-sm font-normal leading-none text-gray-400 dark:text-gray-500">
               Bannari Amman Institute Of Technology

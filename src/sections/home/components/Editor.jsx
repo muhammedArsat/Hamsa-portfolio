@@ -8,7 +8,6 @@ import AOS from "aos";
 import "aos/dist/aos.css";
 import { useEffect } from "react";
 
-
 const aboutMe = ` //about me
 let aboutMe = {
   name: "Hamsavardhini B",
@@ -33,11 +32,13 @@ export default function CodeBlock() {
     AOS.init({ duration: 1000, once: true, offset: 100 });
   }, []);
   return (
-    <div className="overflow-x-auto flex-1 w-full md:max-w-2xl" data-aos= "zoom-in-up">
+    <div
+      className=" flex-1 w-full md:max-w-2xl scrollbar-custom"
+      data-aos="zoom-in-up"
+    >
       <SyntaxHighlighter
         language="javascript"
         style={dracula}
-        
         showLineNumbers
         wrapLongLines={false} // keep code scrollable on mobile
         customStyle={{
@@ -46,7 +47,6 @@ export default function CodeBlock() {
           fontSize: "14px",
           fontFamily: "Mono",
           background: "#0f0f23",
-
         }}
       >
         {aboutMe}

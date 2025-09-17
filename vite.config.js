@@ -5,7 +5,7 @@ import tailwindcss from "@tailwindcss/vite";
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  plugins: [react(),tailwindcss()],
+  plugins: [react(),tailwindcss(),tailwind-scrollbar()],
   resolve: {
     alias: {
       react: path.resolve(__dirname, "./node_modules/react"),

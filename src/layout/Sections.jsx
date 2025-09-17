@@ -9,8 +9,7 @@ import Education from "../sections/education/Education";
 import Cursor from "../common/Cursor";
 import Footer from "../sections/footer/Footer";
 import ClickSpark from "../sections/about/components/Clickspark";
-import SplashCursor from "../common/SplashCursor";
-import Prism from "../common/Prism";
+
 const Sections = () => {
   const [percentageScrolled, setPercentageScrolled] = useState(0);
   useEffect(() => {
