@@ -45,25 +45,22 @@ const Sections = () => {
 
         {/* sections  */}
         <div className="flex flex-col space-y-8 lg:space-y-12 lg:px-16">
-          <section
-            className="pt-24"
-           
-          >
+          <section className="pt-24 scroll-m-20" id="Home">
             <Home />
           </section>
-          <section className="">
+          <section className="scroll-mt-28" id="About">
             <About />
           </section>
-          <section className="">
+          <section className="scroll-mt-28" id="Education">
             <Education />
           </section>
-          <section className="">
+          <section className="scroll-mt-28" id="Skills">
             <Skills />
           </section>
-          <section className="">
+          <section className="scroll-mt-28" id="Project">
             <Project />
           </section>
-          <section>
+          <section className="" id="Contact">
             <Footer />
           </section>
         </div>

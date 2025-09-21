@@ -12,6 +12,10 @@
   @apply cursor-none;
 } */
 
+html{
+  scroll-behavior: smooth;
+}
+
 body.dark {
   @apply bg-white dark:bg-[#181818] text-white;
 }
